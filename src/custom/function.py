@@ -62,7 +62,7 @@ async def suspend(count: int, console: "ColorfulConsole") -> None:
     说明: 此处的一个数据代表一个账号或者一个合集，并非代表一个数据包
     """
     # 启用该函数
-    batches = 100  # 根据实际需求修改
+    batches = 10000  # 根据实际需求修改
     if not count % batches:
         rest_time = 60 * 5  # 根据实际需求修改
         console.print(
